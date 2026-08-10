@@ -1,0 +1,112 @@
+:root {
+  --bg: #0d0d0d;
+  --card: #1a1a1a;
+  --text: #ffffff;
+  --muted: #bbbbbb;
+  --accent: #99b9ff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  max-width: 680px;
+  width: 100%;
+  padding: 2rem 1rem 3rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.banner {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent);
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 2.4rem;
+  margin: 0.4rem 0;
+}
+
+header p {
+  color: var(--muted);
+  margin: 0.4rem 0 1.2rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+h2 {
+  font-size: 1.1rem;
+  color: var(--accent);
+  margin: 0 0 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Link cards with image + label */
+.link-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--card);
+  color: var(--text);
+  text-decoration: none;
+  padding: 0.9rem 1rem;
+  margin: 0.5rem 0;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.45);
+}
+
+.link-card img {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;   /* Looks good for square icons too */
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.link-card span {
+  display: inline-block;
+  line-height: 1.2;
+}
+
+/* Hover / focus states */
+.link-card:hover,
+.link-card:focus-visible {
+  background: var(--accent);
+  color: #111;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255,153,204,0.25);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  color: var(--muted);
+  margin-top: 1rem;
+  font-size: 0.85rem;
+}
+
+/* Responsive polish */
+@media (min-width: 700px) {
+  .container { padding-top: 3rem; }
+  section { margin-bottom: 2.4rem; }
+}
